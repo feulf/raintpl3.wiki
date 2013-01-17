@@ -1,13 +1,5 @@
 RainTPL 3 require PHP > 5.3 to run. You can install RainTPL in the easy way or the hard way (suggested).
 
-## Install RainTPL (easy way)
-1. Download RainTPL from github
-
-2. Extract the package in your web folder
-
-3. Run one of the examples from your browser, example ``http://localhost/raintpl3/example-all.php``. Yes is that easy!!
-
-
 ## Installing RainTPL (hard way)
 1. Install composer https://github.com/composer/composer
 2. Create a composer.json inside your application folder:
@@ -19,51 +11,61 @@ RainTPL 3 require PHP > 5.3 to run. You can install RainTPL in the easy way or t
         }
     }
     ```
-3. Run the following code
+3. Open the command line and run the following:
 
     ``` sh
     $ php composer.phar install
     ```
+4. Now create an index.php file and require the autoload.php of Composer:
+``` php
+    <?php
+    require "vendor/autoload.php";
+```
+5. Configure RainTPL:
+``` php
+	$config = array(
+			"tpl_dir"       => "vendor/rain/raintpl/templates/test/",
+			"cache_dir"     => "vendor/rain/raintpl/cache/"
+		       );
+    Tpl::configure( $configuration );
+```
+6. Init, assign and draw the template:
+``` php
+    $t = new Tpl;
+    $t->assign('title','Hello!');
+    $t->draw('test');
+```
+That's all. You may want to add the PathReplace plugin to let the template to load the right CSS.
 
-4. Run one example of RainTPL with your browser: ```http://localhost/raintpl3/example.php```
 
-
-## Quickstart
-After you installed RainTPL you can run an example or you can start writing your first script. 
-1. use the namespace Rain\Tpl
+## Install RainTPL (easy way)
+1. Download RainTPL from github
+2. Extract the package in your web folder
+3. Run one of the examples from your browser, example ``http://localhost/raintpl3/example-all.php``. Yes is that easy!! Now you can just go on Use RainTPL the easy way!
+4. Now let's start coding:
 ``` php
     <?php
     // namespace
     use Rain\Tpl;
-```
-2. include the main class:
-``` php
     require "library/Rain/Tpl.php";
 ```
-3. configure the class
+5. configure RainTPL
 ``` php
 	$config = array(
 			"tpl_dir"       => "templates/",
 			"cache_dir"     => "cache/"
 		       );
-
     Tpl::configure( $configuration );
 ```
-4. instantiate the object
+6. Init, assign and draw the template
 ``` php
     $t = new Tpl;
-```
-5. assign the values
-``` php
     $t->assign( "title", "Hello World!" );
     $t->assign( "content", "foo" );
-```
-6. print the template 
-``` php
     $t->draw( "index" );
 ```
 
-Obviously you need to create the file _templates/index.html_, that can looks as follow:
+Now you want to create the file _templates/index.html_:
 ``` html
    <!DOCTYPE html>
    <html>
