@@ -1,1 +1,1 @@
-RainTPL documentation is divided in documentation for web designers and documentation for PHP developers
+The RainTPL 3 documentation is divided in documentation for web designers and documentation for PHP developers
