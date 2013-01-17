@@ -1,4 +1,3 @@
-## Basic Knowledge
 RainTPL is an easy PHP template engine, it loads simple HTML templates with tags.
 A template can looks as the following index.html file:
 ``` html
