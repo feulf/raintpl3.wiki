@@ -27,7 +27,31 @@ By default the template are saved into the themes folder, which can be changed i
 
 
 ## {$variable}
+Variables are the dynamic contents of the template, valorized in the execution of the script with RainTPL assign() method. Variable names are case sensitive.
 
+**example**
+``` html
+    {$name}, I am your father!
+```
+**output**
+``` html
+    Luke, I am your father!
+```
+
+### modifiers and operations on variables
+You can execute mathematical operations with variables, assignment and even add modifiers. Modifiers are function executed on the variables
+
+**example**
+``` html
+   {$a=1}
+   {$b=2}
+   {$sum=$a+$b}
+```
+**example**
+``` html
+    {$title|cut:10} // Hello Wor...
+    {$title|touppercase|cut:7} // HELLO W...
+```
 
 ## {#constant#}
 You can access the constants defined in the PHP code using the tag {#constant#}
