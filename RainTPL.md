@@ -1,1 +1,0 @@
-RainTPL 3 is a simple template engine for PHP

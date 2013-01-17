@@ -1,0 +1,1 @@
+RainTPL documentation is divided in documentation for web designers and documentation for PHP developers
