@@ -31,7 +31,7 @@ RainTPL 3 require PHP > 5.3 to run. The best way to install RainTPL is with Comp
                      "tpl_dir"       => "vendor/rain/raintpl/templates/test/",
                      "cache_dir"     => "vendor/rain/raintpl/cache/"
     );
-    Tpl::configure( $configuration );
+    Tpl::configure( $config );
 ```
 7. Init, assign and draw the template:
 ``` php
