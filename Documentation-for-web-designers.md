@@ -79,11 +79,12 @@ With this tag you can include external template as blocks, for example you can i
 _note: you can use a variable to dynamically load a template, for example ``{include="$page"}``_
 
 
-##{if="espression"}
-Checks an espression and print the code between {if}{else} if the condition is true or {else}{/if} if the condition is false:
+##{if="expression"}
+Checks an expression and print the code between {if}{else} if the condition is true or {else}{/if} if the condition is false:
 
 **example**
-``` {if="$age<18"}
+```
+    {if="$age<18"}
          minor
     {else}
          adult
