@@ -18,7 +18,7 @@ By default the template are saved into the themes folder, which can be changed i
 * {$variable}
 * {#constant#}
 * {include="template"}
-* {if="espression"}
+* {if="expression"}
 * {loop="$array"}
 * {function="function name"}
 * {/\* comment \*/}
