@@ -160,3 +160,15 @@ Everything between {noparse} and {/noparse} won't be compiled:
 ``` txt
     this is the {$title}
 ```
+
+## {ignore}
+Everything between {ignore} and {/ignore} won't be output:
+
+**example**
+``` txt
+    this is {ignore}the {$title}{/ignore} number one.
+```
+**output**
+``` txt
+    this number one.
+```
