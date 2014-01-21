@@ -118,6 +118,9 @@ Between {loop} and {/loop} few variables take special values such as:
 * {$value}, the value of the current element of the array
 * {$counter}, count the loops starting from 0 increasing each time by 1
 
+Also between {loop} and {/loop} allows you use:
+* {break}, for terminate the loop
+* {continue}, for continue into the loop
 
 ## {function="function name"}
 Use this tag to execute a PHP function and print the result. You can pass strings, numbers and variables as parameters.
