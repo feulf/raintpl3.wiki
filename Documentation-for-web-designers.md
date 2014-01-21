@@ -136,7 +136,7 @@ Use this tag to execute a PHP function and print the result. You can pass string
 
 
 
-## {/\* comment \*/}
+## {/\* comment \*/} or {ignore}
 Everything between {/\* and \*/} is commented out:
 
 **example**
@@ -148,6 +148,16 @@ Everything between {/\* and \*/} is commented out:
     Hey dude?
 ```
 
+using {ignore} and {/ignore}:
+
+**example**
+``` txt
+    this is {ignore}the {$title}{/ignore} number one.
+```
+**output**
+``` txt
+    this number one.
+```
 
 ## {noparse}
 Everything between {noparse} and {/noparse} won't be compiled:
@@ -159,16 +169,4 @@ Everything between {noparse} and {/noparse} won't be compiled:
 **output**
 ``` txt
     this is the {$title}
-```
-
-## {ignore}
-Everything between {ignore} and {/ignore} won't be output:
-
-**example**
-``` txt
-    this is {ignore}the {$title}{/ignore} number one.
-```
-**output**
-``` txt
-    this number one.
 ```
