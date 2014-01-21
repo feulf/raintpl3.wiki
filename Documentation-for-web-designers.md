@@ -185,11 +185,13 @@ By default autoescape is on, but you can use to scape HTML code:
     {autoescape="off"}{$safe_variable}{/autoescape}
 ```
 if autoscapes is off, the result is:
+
 **output**
 ``` txt
     <script>console.log('this is safe')</script>
 ```
 but if you not use autoscape, and if has the default value on, the result is this:
+
 **output**
 ``` txt
     &lt;script&gt;console.log('this is safe')&lt;/script&gt;
