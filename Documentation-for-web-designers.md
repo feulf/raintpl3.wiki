@@ -55,7 +55,7 @@ You can execute mathematical operations with variables, assignment and even add 
 ## {#constant#}
 You can access the constants defined in the PHP code using the tag {#constant#}
 
-** example
+**example**
 ```
     {#URL#}
 ```
