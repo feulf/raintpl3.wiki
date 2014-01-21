@@ -21,7 +21,7 @@ By default the template are saved into the themes folder, which can be changed i
 * {if="expression"}
 * {loop="$array"}
 * {function="function name"}
-* {/\* comment \*/}
+* {* comment *} or {ignore}
 * {noparse}
 
 
@@ -136,12 +136,12 @@ Use this tag to execute a PHP function and print the result. You can pass string
 
 
 
-## {/\* comment \*/} or {ignore}
-Everything between {/\* and \*/} is commented out:
+## {* comment *} or {ignore}
+Everything between {* and *} is commented out:
 
 **example**
 ``` txt
-    Hey {/\* {$name} what's up \*/} dude?
+    Hey {* {$name} what's up *} dude?
 ```
 **output**
 ``` txt
