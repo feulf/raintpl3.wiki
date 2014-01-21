@@ -103,7 +103,7 @@ This tag allow to loop thru the value of arrays or objects.
     {/loop}
     </ul>
 ```
-**output
+**output**
 ``` html
     <ul>
         <li>0, Sunday</li>
