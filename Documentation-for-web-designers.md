@@ -59,7 +59,7 @@ You can access the constants defined in the PHP code using the tag {#constant#}
 ```
     {#URL#}
 ```
-
+**output**
 ``` html
     http://raintpl.com
 ```
