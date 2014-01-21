@@ -152,11 +152,16 @@ using {ignore} and {/ignore}:
 
 **example**
 ``` txt
-    this is {ignore}the {$title}{/ignore} number one.
+    this is a test of
+    {ignore}
+    the {$var} inside the ignore
+    {/ignore}
+    not to much important.
 ```
 **output**
 ``` txt
-    this number one.
+    this is a test of
+    not to much important.
 ```
 
 ## {noparse}
