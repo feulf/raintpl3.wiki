@@ -152,7 +152,7 @@ using {ignore} and {/ignore}:
 
 **example**
 ``` txt
-    this is a test of
+    this is a test
     {ignore}
     the {$var} inside the ignore
     {/ignore}
@@ -160,7 +160,7 @@ using {ignore} and {/ignore}:
 ```
 **output**
 ``` txt
-    this is a test of
+    this is a test
     not to much important.
 ```
 
