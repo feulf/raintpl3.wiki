@@ -38,6 +38,14 @@ Variables are the dynamic contents of the template, valorized in the execution o
     Luke, I am your father!
 ```
 
+You can access array elements using the ```.``` operator and object properties using ```->``` operator:
+
+**example**
+```
+   {$array.key} 
+   {$object->element}
+```
+
 ### modifiers and operations on variables
 You can execute mathematical operations with variables, assignment and even add modifiers. Modifiers are function executed on the variables
 
