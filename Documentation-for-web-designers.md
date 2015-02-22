@@ -102,7 +102,7 @@ Checks an expression and print the code between {if}{else} if the condition is t
 
 
 ##{loop="$var"}
-This tag allow to loop thru the value of arrays or objects. 
+This tag allow to loop through the value of arrays or objects. 
 
 **example**
 ``` html
