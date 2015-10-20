@@ -186,7 +186,7 @@ Everything between {noparse} and {/noparse} won't be compiled:
 ```
 
 ## {autoescape="off"}
-By default autoescape is on, but you can use to scape HTML code:
+By default autoescape is on, but you can use to escape HTML code:
 
 **example**
 ``` txt
