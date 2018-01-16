@@ -88,7 +88,7 @@ With this tag you can include external template as blocks, for example you can i
 _note: you can use a variable to dynamically load a template, for example ``{include="$page"}``_
 
 
-##{if="expression"}
+## {if="expression"}
 Checks an expression and print the code between {if}{else} if the condition is true or {else}{/if} if the condition is false:
 
 **example**
@@ -101,7 +101,7 @@ Checks an expression and print the code between {if}{else} if the condition is t
 ```
 
 
-##{loop="$var"}
+## {loop="$var"}
 This tag allow to loop through the value of arrays or objects. 
 
 **example**
