@@ -18,7 +18,7 @@ By default the template are saved into the themes folder, which can be changed i
 * {$variable}
 * {#constant#}
 * {include="template"}
-* {if="expression"}
+* {if="expression"} v
 * {loop="$array"}
 * {function="function name"}
 * {* comment *} or {ignore}
@@ -27,7 +27,7 @@ By default the template are saved into the themes folder, which can be changed i
 
 
 ## {$variable}
-Variables are the dynamic contents of the template, valorized in the execution of the script with RainTPL assign() method. Variable names are case sensitive.
+Variables are the dynamic contents of the template, valorized in the execution of the script with RainTPL assign() method. Variable names are case-sensitive.
 
 **example**
 ``` html
